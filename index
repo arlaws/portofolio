@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Prénom Nom</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">LAWSON <span class="highlight">Aaron T.</span></div>
+      
+      <!-- Menu burger -->
+      <div class="burger" id="burger">
+        ☰
+      </div>
+      
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Je suis <span class="highlight">Aaron</span>, Développeur en devenir passionné par le web et le design !</h1>
+      <a href="#projects" class="btn">Voir mes projets</a>
+    </div>
+    <div class="hero-img">
+      <img src="programming.png" alt="Illustration web design">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="about-text">
+      <h2>À propos</h2>
+      <p>
+        Je m'appelle <span class="highlight">LAWSON AARON</span>, passionné par le développement web et le design.
+        J'aime créer des interfaces modernes, ergonomiques et optimisées.
+      </p>
+      <p>
+        Mes compétences principales sont <strong>HTML, CSS, JS</strong> et <strong>PHP, SQL</strong>.  
+        Je continue d'apprendre et de progresser chaque jour !
+      </p>
+      <a href="#" class="btn">Télécharger mon CV</a>
+    </div>
+    <div class="about-img">
+      <img src="photo.png" alt="Photo profil">
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>Mes Projets</h2>
+    <div class="project-cards">
+      <div class="card">
+        <h3>Projet 1</h3>
+        <p>Un site vitrine réalisé avec HTML, CSS et JS.</p>
+        <a href="#" class="btn">Voir</a>
+      </div>
+      <div class="card">
+        <h3>Projet 2</h3>
+        <p>Une application web connectée à une base.</p>
+        <a href="#" class="btn">Voir</a>
+      </div>
+      <div class="card">
+        <h3>Projet 3</h3>
+        <p>Un portfolio interactif et responsive.</p>
+        <a href="#" class="btn">Voir</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <h2>Mes Compétences</h2>
+    <div class="skills-container">
+      <div class="skill">
+        <h3>Développement</h3>
+        <p>HTML / CSS</p>
+        <div class="progress"><span style="width: 90%"></span></div>
+        <p>JavaScript</p>
+        <div class="progress"><span style="width: 75%"></span></div>
+        <p>PHP / SQL</p>
+        <div class="progress"><span style="width: 70%"></span></div>
+      </div>
+      <div class="skill">
+        <h3>Design</h3>
+        <p>UI / UX</p>
+        <div class="progress"><span style="width: 85%"></span></div>
+        <p>Photoshop</p>
+        <div class="progress"><span style="width: 65%"></span></div>
+        <p>Figma</p>
+        <div class="progress"><span style="width: 80%"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Vous avez un projet en tête ?</h2>
+    <p>N’hésitez pas à me <span class="highlight">contacter</span></p>
+    <form class="contact-form">
+      <input type="text" placeholder="Votre Nom" required>
+      <input type="email" placeholder="Votre Email" required>
+      <textarea placeholder="Votre Message" required></textarea>
+      <button type="submit" class="btn">Envoyer</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 - Portfolio Aaron T. LAWSON. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
